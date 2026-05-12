@@ -138,12 +138,13 @@
           {% elif lesson.video_url %}
             {# Кеңес: YouTube/Vimeo embed link берсең (iframe) әдемі көрінеді #}
             <div class="relative rounded-3xl border border-slate-800 bg-black overflow-hidden aspect-video">
-              <iframe class="absolute inset-0 w-full h-full"
-                      src="{{ lesson.video_url }}"
+              <iframe class="absolute inset-0 w-full h-full" src="{{ lesson.video_url }}" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+              <!-- <iframe class="absolute inset-0 w-full h-full"
+                      src="#"
                       title="Lesson video"
                       frameborder="0"
                       allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                      allowfullscreen></iframe>
+                      allowfullscreen></iframe> -->
             </div>
             <div class="mt-3 text-xs text-slate-500">
               Егер сілтеме ашылмаса — video_url-ды embed форматына ауыстыр.
